@@ -83,6 +83,7 @@ ignore = ["N812", "N806", "RUF001", "RUF002", "RUF003"]
 "scripts/anchor_report.py" = ["E501"]
 "scripts/calibration_report.py" = ["E501"]
 "scripts/run_bm25.py" = ["E501"]
+"scripts/run_trex.py" = ["E501"]
 
 [tool.mypy]
 python_version = "3.11"
@@ -92,6 +93,16 @@ warn_redundant_casts = true
 disallow_untyped_defs = true
 ignore_missing_imports = true
 files = ["src/systemone"]
+
+# Ported upstream modules (see src/systemone/bench/trex/NOTICE) are kept as upstream wrote them, untyped.
+[[tool.mypy.overrides]]
+module = [
+  "systemone.bench.trex.engine",
+  "systemone.bench.trex.planner",
+  "systemone.bench.trex.safety",
+  "systemone.bench.trex.course",
+]
+disallow_untyped_defs = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
