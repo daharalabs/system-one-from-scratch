@@ -211,6 +211,7 @@ table.ledger { width: 100%; min-width: 840px; border-collapse: collapse; font-si
 :root[data-look="cinema"] .ledger tr.focus .accbar b { border-left-color: var(--panel); }
 :root[data-look="cinema"] .ledger tr.focus .accbar i { background: var(--panel); }
 :root[data-look="cinema"] .ledger tr.focus .rank, :root[data-look="cinema"] .ledger tr.focus .readout, :root[data-look="cinema"] .ledger tr.focus .pv { color: var(--panel); }
+:root[data-look="cinema"] .ledger tr.focus .cite, :root[data-look="cinema"] .ledger tr.focus .cite a { color: var(--panel); }
 :root[data-look="cinema"] .ledger tr.focus .pv-independent::before { background: var(--panel); }
 .key-line { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; font-size: 13px; color: var(--ink2); align-items: center; }
 .key-line .tick { display: inline-block; width: 0; height: 14px; border-left: 1.25px dashed var(--accent-text); margin-right: 6px; vertical-align: middle; }
