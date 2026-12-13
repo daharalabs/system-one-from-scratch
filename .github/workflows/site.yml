@@ -23,7 +23,7 @@ jobs:
     name: Check data, type-check and build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0  # site_data.py checks corrections against their commits
       - uses: astral-sh/setup-uv@v6
