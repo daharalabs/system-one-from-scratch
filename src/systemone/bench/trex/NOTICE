@@ -1,0 +1,16 @@
+systemone.bench.trex
+
+The files engine.py, planner.py, safety.py and course.py in this directory are ported from
+examples/t_rex/trex/ in https://github.com/Contrastive-LM/CLM at commit
+458fa3dcace4ea8b065289d03d4df12452ddd7aa (Apache License 2.0). That code in turn comes from
+https://github.com/virajbhartiya/laya-vs-jev (Apache License 2.0), as its module docstring states. The game
+rules, constants and collision boxes follow Chromium's offline dino game (BSD-3-Clause).
+
+Ported unchanged in behaviour; the edits are formatting and lint fixes. The upstream real-time
+multi-process player (pilot.py, brain.py, backends.py) is NOT copied. loop.py, prompt.py and deciders.py are
+our own code: a synchronous lockstep re-implementation of the upstream decision loop's semantics (planner
+labels, shield veto, arrival check, emergency check, held-key handling), checked against the upstream
+loop in lockstep mode.
+
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0 (the repository's LICENSE file carries the
+same text).
