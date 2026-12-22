@@ -44,7 +44,7 @@ SCHEMA = MODELS / "_schema.json"
 INDEX = ROOT / "research" / "papers" / "index.yaml"
 META = ROOT / "research" / "papers" / "metadata.json"
 OUT = ROOT / "site" / "src" / "data"
-REPO_URL = "https://github.com/sourav-dhar/system-one-from-scratch/blob/main/"
+REPO_URL = "https://github.com/daharalabs/system-one-from-scratch/blob/main/"
 
 Provenance = Literal["independent", "self-reported", "code", "ours", "inferred"]
 Family = Literal[

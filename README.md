@@ -7,7 +7,7 @@
 
 <br>
 
-[![CI](https://img.shields.io/github/actions/workflow/status/sourav-dhar/system-one-from-scratch/ci.yml?branch=main&style=flat-square&label=ci&labelColor=14161B&color=1BAF7A)](https://github.com/sourav-dhar/system-one-from-scratch/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-14161B?style=flat-square&labelColor=14161B&color=555B67)](pyproject.toml) [![License](https://img.shields.io/badge/code-Apache--2.0-14161B?style=flat-square&labelColor=14161B&color=555B67)](LICENSE) [![Survey](https://img.shields.io/badge/field%20survey-30%20systems-14161B?style=flat-square&labelColor=14161B&color=E2501E)](docs/research/survey.md) [![Papers](https://img.shields.io/badge/library-64%20papers-14161B?style=flat-square&labelColor=14161B&color=E2501E)](research/papers/MANIFEST.md)
+[![CI](https://img.shields.io/github/actions/workflow/status/daharalabs/system-one-from-scratch/ci.yml?branch=main&style=flat-square&label=ci&labelColor=14161B&color=1BAF7A)](https://github.com/daharalabs/system-one-from-scratch/actions/workflows/ci.yml) [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12-14161B?style=flat-square&labelColor=14161B&color=555B67)](pyproject.toml) [![License](https://img.shields.io/badge/code-Apache--2.0-14161B?style=flat-square&labelColor=14161B&color=555B67)](LICENSE) [![Survey](https://img.shields.io/badge/field%20survey-30%20systems-14161B?style=flat-square&labelColor=14161B&color=E2501E)](docs/research/survey.md) [![Papers](https://img.shields.io/badge/library-64%20papers-14161B?style=flat-square&labelColor=14161B&color=E2501E)](research/papers/MANIFEST.md)
 
 **[Field guide](#the-field-guide)** · **[Findings](#findings-so-far)** · **[What we are building](#what-we-are-building)** · **[Quickstart](#quickstart)** · **[Roadmap](#roadmap)**
 
@@ -165,7 +165,7 @@ Inkling joins as an API readout and a distillation teacher, plus an off-target f
 ## Quickstart
 
 ```bash
-git clone https://github.com/sourav-dhar/system-one-from-scratch && cd system-one-from-scratch
+git clone https://github.com/daharalabs/system-one-from-scratch && cd system-one-from-scratch
 uv sync --extra dev --extra data        # CPU PyTorch; no GPU needed for development
 uv run systemone demo                   # synthetic end-to-end training run, about a minute on a laptop
 uv run pytest                           # 82 tests
@@ -251,7 +251,7 @@ assets/          README graphics (generated) and fonts (SIL OFL)
   title        = {System One from Scratch: a rebuild, a field survey, and an open decision model},
   author       = {Dhar, Sourav},
   year         = {2026},
-  howpublished = {\url{https://github.com/sourav-dhar/system-one-from-scratch}}
+  howpublished = {\url{https://github.com/daharalabs/system-one-from-scratch}}
 }
 ```
 
