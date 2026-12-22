@@ -51,8 +51,8 @@ serve = [
 systemone = "systemone.cli:main"
 
 [project.urls]
-Repository = "https://github.com/sourav-dhar/system-one-from-scratch"
-Issues = "https://github.com/sourav-dhar/system-one-from-scratch/issues"
+Repository = "https://github.com/daharalabs/system-one-from-scratch"
+Issues = "https://github.com/daharalabs/system-one-from-scratch/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/systemone"]
